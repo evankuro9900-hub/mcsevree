@@ -1,0 +1,15 @@
+# Jangan commit file env asli berisi kredensial
+.env
+.env.local
+
+# Data dunia Minecraft jangan ikut di-commit ke git -- ini disimpan
+# di Railway Volume, bukan di repo
+/data/
+*.mcworld
+*.mcpack
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
