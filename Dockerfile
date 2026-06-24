@@ -8,8 +8,8 @@ FROM itzg/minecraft-bedrock-server:latest
 # EULA wajib diisi TRUE lewat environment variable di Railway dashboard,
 # bukan di-hardcode di sini, supaya kamu tetap yang menyetujui secara eksplisit.
 
-# Volume /data dipakai untuk menyimpan world, server.properties, dan permissions.
-VOLUME ["/data"]
+# Persistent storage for /data (world, server.properties, permissions) must be
+# configured using a Railway Volume mounted at /data via the Railway dashboard.
 
 EXPOSE 19132/udp
 EXPOSE 19133/udp
